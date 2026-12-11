@@ -1,3 +1,31 @@
+import attendanceImage from '../assets/attendance-illustration.svg';
+import heroImage from '../assets/hero.png';
+
+const featureImages = [
+  {
+    id: 1,
+    title: 'Attendance Tracking',
+    description: 'Keep student attendance organized in one digital register.',
+    image: attendanceImage,
+    alt: 'Digital student attendance list',
+  },
+  {
+    id: 2,
+    title: 'Attendance Analytics',
+    description: 'Understand attendance patterns through visual reports.',
+    image: heroImage,
+    alt: 'Attendance analytics dashboard',
+  },
+  {
+    id: 3,
+    title: 'Verification',
+    description: 'Explore QR-based verification in AttendEase.',
+    image:  heroImage,
+    alt: 'QR code verification on a phone',
+  },
+];
+
+
 function About() {
   return (
     <main>
@@ -61,6 +89,35 @@ function About() {
 
         </div>
       </section>
+
+<section className="section image-gallery-section">
+  <div className="container">
+
+    <div className="section-head">
+      <span className="eyebrow">Explore the features</span>
+      <h2>See how AttendEase works</h2>
+      <p>Explore the features of AttendEase.</p>
+    </div>
+
+    <div className="image-gallery-grid">
+      {featureImages.map((feature) => (
+        <article
+          className="image-feature-card glass"
+          key={feature.id}
+        >
+          <img src={feature.image} alt={feature.alt} />
+
+          <div className="image-feature-copy">
+            <h3>{feature.title}</h3>
+            <p>{feature.description}</p>
+          </div>
+
+        </article>
+      ))}
+    </div>
+
+  </div>
+</section>
 
       {/* Statistics */}
       <section className="stats-section">
