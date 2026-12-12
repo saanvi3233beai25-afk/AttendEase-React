@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { NavLink, Link } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
-
+import logo from '../assets/attendease-logo.png';
 function Navbar() {
   const { user, logout } = useAuth();
   const [menuOpen, setMenuOpen] = useState(false);
@@ -31,10 +31,13 @@ function Navbar() {
     <header className="navbar">
       <div className="nav-inner">
 
-        <Link className="logo" to="/" onClick={closeMenu}>
-          📘 <span>AttendEase</span>
-        </Link>
-
+       <Link className="logo" to="/" onClick={closeMenu}>
+  <img
+    src={logo}
+    alt="AttendEase"
+    className="brand-logo"
+  />
+</Link>
         <button
           type="button"
           className="nav-toggle-label"

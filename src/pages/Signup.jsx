@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-
+import logo from '../assets/attendease-logo.png';
 function Signup() {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
@@ -105,9 +105,15 @@ function Signup() {
     <main>
       <section className="auth-section">
 
-        <div className="auth-card glass">
+   <div className="auth-card glass">
 
-          <div className="auth-icon">🧑‍🎓</div>
+  <img
+    src={logo}
+    alt="AttendEase"
+    className="auth-brand-logo"
+  />
+
+  <div className="auth-icon">🧑‍🎓</div>
 
           <span className="eyebrow">Get Started</span>
 

@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
-
+import logo from '../assets/attendease-logo.png';
 function Login() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -105,9 +105,15 @@ function Login() {
   return (
     <main>
       <section className="auth-section">
-        <div className="auth-card glass">
+       <div className="auth-card glass">
 
-          <div className="auth-icon">🔐</div>
+  <img
+    src={logo}
+    alt="AttendEase"
+    className="auth-brand-logo"
+  />
+
+  <div className="auth-icon">🔐</div>
 
           <span className="eyebrow">Welcome Back</span>
 
